@@ -1,0 +1,60 @@
+// Bootstrap importado por módulos: solo lo que la web utiliza.
+@import 'tokens';
+
+// --- Variables de Bootstrap adaptadas a la marca ---
+$primary:   $sf-ink;
+$secondary: $sf-gray-text;
+$light:     $sf-surface;
+$dark:      $sf-ink;
+$body-color: $sf-ink;
+$body-bg:    $sf-white;
+$link-color: $sf-ink;
+$link-hover-color: $sf-accent;
+$border-color: $sf-line;
+
+$font-family-sans-serif: $sf-font;
+$font-size-base: 1.0625rem;
+$line-height-base: 1.6;
+$headings-font-weight: 600;
+$headings-line-height: 1.12;
+
+$border-radius:    $sf-radius-sm;
+$border-radius-lg: $sf-radius;
+$btn-border-radius:    999px;
+$btn-border-radius-lg: 999px;
+$btn-padding-y-lg: .9rem;
+$btn-padding-x-lg: 1.6rem;
+$btn-font-weight: 600;
+$input-border-color: #D6D6D6;
+$input-padding-y: .8rem;
+$input-padding-x: 1rem;
+$input-focus-border-color: $sf-accent;
+$input-focus-box-shadow: 0 0 0 .25rem rgba($sf-accent, .18);
+$form-label-font-weight: 600;
+$form-check-input-checked-bg-color: $sf-accent;
+$form-check-input-checked-border-color: $sf-accent;
+$form-feedback-invalid-color: #B42318;
+$focus-ring-color: rgba($sf-accent, .35);
+
+$container-max-widths: (sm: 540px, md: 720px, lg: 960px, xl: 1140px, xxl: 1240px);
+$enable-smooth-scroll: false; // lo gestiona main.scss respetando "reducir movimiento"
+
+@import 'bootstrap/scss/functions';
+@import 'bootstrap/scss/variables';
+@import 'bootstrap/scss/variables-dark';
+@import 'bootstrap/scss/maps';
+@import 'bootstrap/scss/mixins';
+@import 'bootstrap/scss/utilities';
+
+@import 'bootstrap/scss/root';
+@import 'bootstrap/scss/reboot';
+@import 'bootstrap/scss/type';
+@import 'bootstrap/scss/containers';
+@import 'bootstrap/scss/grid';
+@import 'bootstrap/scss/forms';
+@import 'bootstrap/scss/buttons';
+@import 'bootstrap/scss/transitions';
+@import 'bootstrap/scss/nav';
+@import 'bootstrap/scss/navbar';
+@import 'bootstrap/scss/helpers';
+@import 'bootstrap/scss/utilities/api';
