@@ -30,6 +30,19 @@ a { text-underline-offset: .2em; }
 
 ::selection { background: rgba($sf-accent, .25); }
 
+// Foco visible en todos los botones, también sobre fondos oscuros y morados
+.btn:focus-visible {
+  outline: 2px solid $sf-accent;
+  outline-offset: 3px;
+  box-shadow: none;
+}
+.site-header, .hero, .section--dark, .site-footer {
+  :focus-visible, .btn:focus-visible { outline-color: #B9A9F2; }
+}
+.plan {
+  :focus-visible, .btn:focus-visible { outline-color: $sf-white; }
+}
+
 .skip-link {
   position: absolute;
   left: 1rem;
@@ -393,7 +406,7 @@ a { text-underline-offset: .2em; }
 }
 
 .plan-text {
-  color: rgba($sf-white, .85);
+  color: $sf-white;
   font-size: 1.1rem;
   margin: 0;
 }
