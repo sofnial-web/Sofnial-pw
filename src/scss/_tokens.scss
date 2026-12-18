@@ -11,7 +11,8 @@ $sf-gray-text:  #5E5E5E;   // gris para texto pequeño: cumple contraste AA sobr
 $sf-surface:    #F5F5F5;   // gris claro
 $sf-line:       #E6E6E6;   // líneas y bordes
 $sf-accent:     #7257D5;   // morado de acento (uso sutil)
-$sf-accent-soft: #F1EEFB;  // fondo muy suave del acento
+$sf-accent-soft: #EEEAFB;  // fondo muy suave del acento
+$sf-accent-dark: #5B43BF;  // morado oscuro (hover, texto sobre fondo claro)
 
 // Tipografía
 $sf-font: 'Figtree Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -22,7 +23,7 @@ $sf-radius:    1rem;
 $sf-radius-lg: 1.75rem;
 
 // Ritmo vertical de secciones
-$sf-section-y:    clamp(4.5rem, 9vw, 8rem);
+$sf-section-y:    clamp(3.5rem, 8vw, 7rem);
 
 // Movimiento
 $sf-ease: cubic-bezier(.22, .61, .36, 1);

@@ -9,7 +9,7 @@ export const site = {
   contact: {
     email: 'sofnial.contacto@gmail.com',      // p. ej. 'hola@sofnial.com'
     phone: '+34 641 10 29 81',      // p. ej. '+34 600 000 000'
-    whatsapp: '+34 641 10 29 81',   // número en formato internacional sin espacios ni '+', p. ej. '34600000000'
+    whatsapp: '+34 641 10 29 81',   // número con prefijo, p. ej. '+34 600 00 00 00' (se limpia solo)
   },
 
   social: {

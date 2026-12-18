@@ -6,7 +6,7 @@
   <title>SOFNIAL · Desarrollo web y soluciones digitales en Osona</title>
   <meta name="description" content="Diseñamos y desarrollamos páginas web, tiendas online, aplicaciones web y sistemas de reservas para empresas, comercios y profesionales de Osona y Cataluña.">
   <link rel="canonical" href="https://sofnial.com/">
-  <meta name="theme-color" content="#FFFFFF">
+  <meta name="theme-color" content="#242424">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
@@ -44,124 +44,96 @@
 
     <!-- ============ INICIO ============ -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="container">
-        <div class="row align-items-center gy-5">
-          <div class="col-lg-7">
-            <p class="hero-place">Desarrollo web en Osona, Cataluña</p>
-            <h1 id="hero-title" class="hero-title">Transformamos ideas en soluciones digitales.</h1>
-            <p class="hero-lead">Diseñamos y desarrollamos webs, tiendas online y herramientas a medida para que tu negocio funcione mejor en internet. Te acompañamos desde la primera idea hasta mucho después de publicar.</p>
-            <div class="hero-actions">
-              <a class="btn btn-primary btn-lg" href="#contacto">Solicitar presupuesto</a>
-              <a class="btn btn-ghost btn-lg" href="#servicios">Ver servicios</a>
-            </div>
-          </div>
-          <div class="col-lg-5">
-            <div class="hero-visual">
-              <!-- @include partials/hero-symbol.svg -->
-              <div class="hero-chip hero-chip--a" aria-hidden="true"><span class="dot"></span>Idea</div>
-              <div class="hero-chip hero-chip--b" aria-hidden="true"><span class="dot dot--accent"></span>Solución publicada</div>
-            </div>
-          </div>
+      <div class="hero-art" aria-hidden="true">
+        <!-- @include partials/hero-symbol.svg -->
+      </div>
+      <div class="container hero-inner">
+        <h1 id="hero-title" class="hero-title">Transformamos ideas en soluciones digitales.</h1>
+        <p class="hero-lead">Webs, tiendas online y aplicaciones a medida para tu negocio.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent btn-lg" href="#contacto">Solicitar presupuesto</a>
+          <a class="btn btn-outline-light btn-lg" href="#servicios">Ver servicios</a>
         </div>
       </div>
     </section>
 
     <!-- ============ SERVICIOS ============ -->
-    <section id="servicios" class="section" aria-labelledby="servicios-title">
+    <section id="servicios" class="section section--surface" aria-labelledby="servicios-title">
       <div class="container">
-        <div class="section-head">
-          <h2 id="servicios-title" class="section-title">Qué hacemos</h2>
-          <p class="section-lead">Cada proyecto se adapta a tu negocio. Estas son las áreas en las que podemos ayudarte.</p>
-        </div>
+        <h2 id="servicios-title" class="section-title">Qué hacemos</h2>
 
-        <div class="services-grid">
+        <div class="services">
           <article class="service">
-            <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 8.5h18"/><path d="M6 6.25h.01M8.25 6.25h.01"/><path d="M7 12.5h6M7 15.5h10"/></svg>
-            <h3 class="service-title">Desarrollo web</h3>
-            <p>Webs corporativas rápidas y fáciles de gestionar. También rediseñamos y modernizamos la web que ya tienes.</p>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 8.5h18"/><path d="M7 12.5h6M7 15.5h10"/></svg></span>
+            <h3>Desarrollo web</h3>
+            <p>Webs rápidas, modernas y fáciles de gestionar.</p>
           </article>
-
           <article class="service">
-            <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1.5 1.5 0 0 1-1.5 1.4H7.7a1.5 1.5 0 0 1-1.5-1.4L5 8Z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></svg>
-            <h3 class="service-title">Tiendas online</h3>
-            <p>Ecommerce para vender tus productos por internet, con pagos seguros y una gestión sencilla de pedidos.</p>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.1a1.5 1.5 0 0 1-1.5 1.4H7.7a1.5 1.5 0 0 1-1.5-1.4L5 8Z"/><path d="M9 10.5V7a3 3 0 0 1 6 0v3.5"/></svg></span>
+            <h3>Tiendas online</h3>
+            <p>Vende por internet con pagos seguros.</p>
           </article>
-
           <article class="service">
-            <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3.5" width="18" height="17" rx="2.5"/><path d="M9 3.5v17"/><path d="M12 8h6M12 12h6M12 16h3.5"/></svg>
-            <h3 class="service-title">Aplicaciones web</h3>
-            <p>Herramientas a medida y paneles privados de administración para organizar clientes, pedidos o tareas internas.</p>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3.5" width="18" height="17" rx="2.5"/><path d="M9 3.5v17"/><path d="M12 8h6M12 12h6M12 16h3.5"/></svg></span>
+            <h3>Aplicaciones web</h3>
+            <p>Herramientas y paneles a medida.</p>
           </article>
-
           <article class="service">
-            <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg>
-            <h3 class="service-title">Reservas y citas</h3>
-            <p>Sistemas para que tus clientes reserven o pidan cita online, con avisos y una agenda que controlas tú.</p>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span>
+            <h3>Reservas y citas</h3>
+            <p>Tus clientes reservan online, tú controlas la agenda.</p>
           </article>
-
           <article class="service">
-            <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="6.5" rx="2"/><rect x="4" y="13.5" width="16" height="6.5" rx="2"/><path d="M7.5 7.25h.01M7.5 16.75h.01M11 7.25h5M11 16.75h5"/></svg>
-            <h3 class="service-title">Hosting y mantenimiento</h3>
-            <p>Alojamos tu web, la mantenemos actualizada y segura, y te damos soporte cuando lo necesites.</p>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="6.5" rx="2"/><rect x="4" y="13.5" width="16" height="6.5" rx="2"/><path d="M7.5 7.25h.01M7.5 16.75h.01M11 7.25h5M11 16.75h5"/></svg></span>
+            <h3>Hosting y mantenimiento</h3>
+            <p>Tu web siempre segura y actualizada.</p>
           </article>
-
           <article class="service">
-            <svg class="service-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>
-            <h3 class="service-title">Soluciones personalizadas</h3>
-            <p>¿Tienes un proceso que te quita tiempo? Lo analizamos contigo y buscamos la forma de digitalizarlo.</p>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></span>
+            <h3>A medida</h3>
+            <p>Digitalizamos lo que te quita tiempo.</p>
           </article>
-        </div>
-
-        <div class="plan-band">
-          <div>
-            <h3 class="plan-title">Después de publicar, seguimos contigo</h3>
-            <p class="mb-0">Con el plan mensual de hosting y mantenimiento te olvidas de servidores, actualizaciones y copias de seguridad. Y si necesitas cambios o nuevas funciones, sabes a quién llamar.</p>
-          </div>
-          <a class="btn btn-outline-dark" href="#contacto" data-service-link="mantenimiento">Preguntar por el plan</a>
         </div>
       </div>
     </section>
 
-    <!-- ============ NOSOTROS ============ -->
-    <section id="nosotros" class="section section--surface" aria-labelledby="nosotros-title">
-      <div class="container">
-        <div class="row gy-5 align-items-start">
-          <div class="col-lg-6">
-            <h2 id="nosotros-title" class="section-title">Somos Nicolás y Alan</h2>
-            <p class="section-lead">SOFNIAL es un proyecto de dos socios a los que les apasiona la tecnología y el desarrollo web. Trabajamos con empresas, comercios y profesionales que quieren dar un paso adelante en internet, sin complicaciones.</p>
-            <p class="text-body-muted">Hablarás siempre con nosotros: las mismas personas que escuchan lo que necesitas son las que diseñan y programan tu proyecto.</p>
+    <!-- ============ PLAN MENSUAL ============ -->
+    <section class="plan" aria-labelledby="plan-title">
+      <div class="container plan-inner">
+        <div>
+          <h2 id="plan-title" class="plan-title">Después de publicar, seguimos contigo</h2>
+          <p class="plan-text">Hosting, mantenimiento y soporte con una cuota mensual.</p>
+        </div>
+        <a class="btn btn-light btn-lg" href="#contacto" data-service-link="mantenimiento">Preguntar por el plan</a>
+      </div>
+    </section>
 
-            <div class="founders">
-              <!-- Para añadir fotos: sustituye cada <span class="founder-mark"> por <img class="founder-photo" src="..." alt="..."> -->
-              <div class="founder">
+    <!-- ============ NOSOTROS ============ -->
+    <section id="nosotros" class="section" aria-labelledby="nosotros-title">
+      <div class="container">
+        <div class="row gy-5 align-items-center">
+          <div class="col-lg-5">
+            <div class="founders" aria-label="Fundadores">
+              <!-- Para poner fotos: sustituye cada .founder-mark por <img class="founder-photo" src="..." alt="Nombre"> -->
+              <figure class="founder">
                 <span class="founder-mark" aria-hidden="true">N</span>
-                <div><p class="founder-name">Nicolás</p><p class="founder-role">Cofundador</p></div>
-              </div>
-              <div class="founder">
+                <figcaption>Nicolás</figcaption>
+              </figure>
+              <figure class="founder founder--b">
                 <span class="founder-mark" aria-hidden="true">A</span>
-                <div><p class="founder-name">Alan</p><p class="founder-role">Cofundador</p></div>
-              </div>
+                <figcaption>Alan</figcaption>
+              </figure>
             </div>
           </div>
+          <div class="col-lg-6 offset-lg-1">
+            <h2 id="nosotros-title" class="section-title">Somos Nicolás y Alan</h2>
+            <p class="section-lead">Dos socios apasionados por la tecnología. Quien te escucha es quien diseña y programa tu proyecto.</p>
 
-          <div class="col-lg-5 offset-lg-1">
             <ul class="values">
-              <li>
-                <h3>Trato cercano</h3>
-                <p>Te explicamos cada decisión en un lenguaje claro y estamos disponibles cuando nos necesitas.</p>
-              </li>
-              <li>
-                <h3>Soluciones a tu medida</h3>
-                <p>No partimos de plantillas genéricas: cada proyecto empieza por entender cómo funciona tu negocio.</p>
-              </li>
-              <li>
-                <h3>Desarrollo moderno</h3>
-                <p>Webs rápidas, seguras y adaptadas a móvil, preparadas para crecer cuando tu negocio lo haga.</p>
-              </li>
-              <li>
-                <h3>Compromiso con cada proyecto</h3>
-                <p>Cuidamos los detalles y seguimos a tu lado después de la entrega.</p>
-              </li>
+              <li><span class="icon-tile icon-tile--sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18.5 3.5 21l.5-4A8 8 0 1 1 12 20a8 8 0 0 1-7-1.5Z"/></svg></span>Trato cercano</li>
+              <li><span class="icon-tile icon-tile--sm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".5"/></svg></span>Hecho a tu medida</li>
+              <li><span class="icon-tile icon-tile--sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 13.5h6L10 21l8-10.5h-6L13 3Z"/></svg></span>Desarrollo moderno</li>
+              <li><span class="icon-tile icon-tile--sm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg></span>Compromiso real</li>
             </ul>
           </div>
         </div>
@@ -171,42 +143,15 @@
     <!-- ============ PROCESO ============ -->
     <section id="proceso" class="section section--dark" aria-labelledby="proceso-title">
       <div class="container">
-        <div class="section-head">
-          <h2 id="proceso-title" class="section-title">Cómo trabajamos</h2>
-          <p class="section-lead">Un proceso claro, para que sepas en todo momento en qué punto está tu proyecto.</p>
-        </div>
+        <h2 id="proceso-title" class="section-title">Cómo trabajamos</h2>
 
-        <ol class="steps">
-          <li class="step">
-            <span class="step-num">01</span>
-            <h3>Primera conversación</h3>
-            <p>Nos cuentas tu idea o tu problema. Sin compromiso y sin tecnicismos.</p>
-          </li>
-          <li class="step">
-            <span class="step-num">02</span>
-            <h3>Análisis</h3>
-            <p>Estudiamos tu negocio, tus clientes y lo que necesitas de verdad.</p>
-          </li>
-          <li class="step">
-            <span class="step-num">03</span>
-            <h3>Propuesta y presupuesto</h3>
-            <p>Te enviamos una propuesta detallada con alcance, plazos y precio.</p>
-          </li>
-          <li class="step">
-            <span class="step-num">04</span>
-            <h3>Diseño y desarrollo</h3>
-            <p>Diseñamos y programamos, enseñándote avances para que opines por el camino.</p>
-          </li>
-          <li class="step">
-            <span class="step-num">05</span>
-            <h3>Entrega y publicación</h3>
-            <p>Publicamos tu proyecto en tu dominio y te enseñamos a gestionarlo.</p>
-          </li>
-          <li class="step">
-            <span class="step-num">06</span>
-            <h3>Mantenimiento y soporte</h3>
-            <p>Lo mantenemos al día y seguro, y te ayudamos cuando lo necesites.</p>
-          </li>
+        <ol class="timeline">
+          <li><span class="timeline-dot">1</span><h3>Hablamos</h3><p>Nos cuentas tu idea, sin compromiso.</p></li>
+          <li><span class="timeline-dot">2</span><h3>Analizamos</h3><p>Vemos qué necesita tu negocio.</p></li>
+          <li><span class="timeline-dot">3</span><h3>Presupuesto</h3><p>Propuesta clara, con plazos y precio.</p></li>
+          <li><span class="timeline-dot">4</span><h3>Diseño y desarrollo</h3><p>Te enseñamos avances por el camino.</p></li>
+          <li><span class="timeline-dot">5</span><h3>Publicación</h3><p>Lo ponemos en marcha en tu dominio.</p></li>
+          <li><span class="timeline-dot">6</span><h3>Soporte</h3><p>Seguimos a tu lado después.</p></li>
         </ol>
       </div>
     </section>
@@ -214,38 +159,36 @@
     <!-- ============ PROYECTOS ============ -->
     <section id="proyectos" class="section" aria-labelledby="proyectos-title">
       <div class="container">
-        <div class="section-head">
+        <div class="projects-head">
           <h2 id="proyectos-title" class="section-title">Proyectos</h2>
-          <p class="section-lead">Estamos empezando, así que de momento te enseñamos proyectos de demostración que muestran cómo trabajamos. Pronto los iremos sustituyendo por trabajos reales.</p>
+          <p class="projects-note">Proyectos de ejemplo mientras preparamos los primeros trabajos reales.</p>
         </div>
 
-        <!-- Para añadir un proyecto real: duplica un <article class="project">, cambia la imagen
-             (.project-shot → <img>) y elimina la etiqueta "Ejemplo". -->
-        <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <article class="project">
-              <div class="project-shot project-shot--corp" aria-hidden="true">
+        <!-- Para añadir un proyecto real: duplica un .project, pon un <img> dentro de .project-shot
+             y quita la etiqueta "Ejemplo". -->
+        <div class="projects" tabindex="0" aria-label="Lista de proyectos, desliza para ver más">
+          <article class="project">
+            <div class="project-shot project-shot--a" aria-hidden="true">
+              <div class="mock">
                 <div class="mock-bar"><i></i><i></i><i></i></div>
                 <div class="mock-body">
                   <div class="mock-line w-50 strong"></div>
                   <div class="mock-line w-75"></div>
-                  <div class="mock-line w-60"></div>
                   <div class="mock-btn"></div>
                   <div class="mock-cols"><span></span><span></span><span></span></div>
                 </div>
               </div>
-              <div class="project-body">
-                <span class="tag-demo">Ejemplo</span>
-                <h3 class="project-title">Web corporativa para un despacho profesional</h3>
-                <p>Una web clara para presentar servicios, equipo y datos de contacto, con un formulario que llega directo al correo.</p>
-                <p class="project-type">Web corporativa</p>
-              </div>
-            </article>
-          </div>
+            </div>
+            <div class="project-body">
+              <span class="tag-demo">Ejemplo</span>
+              <h3>Despacho profesional</h3>
+              <p>Web corporativa con formulario de contacto.</p>
+            </div>
+          </article>
 
-          <div class="col-md-6 col-lg-4">
-            <article class="project">
-              <div class="project-shot project-shot--booking" aria-hidden="true">
+          <article class="project">
+            <div class="project-shot project-shot--b" aria-hidden="true">
+              <div class="mock">
                 <div class="mock-bar"><i></i><i></i><i></i></div>
                 <div class="mock-body">
                   <div class="mock-line w-40 strong"></div>
@@ -256,37 +199,30 @@
                   <div class="mock-slots"><span></span><span class="on"></span><span></span></div>
                 </div>
               </div>
-              <div class="project-body">
-                <span class="tag-demo">Ejemplo</span>
-                <h3 class="project-title">Reservas online para un centro de estética</h3>
-                <p>Los clientes eligen tratamiento, día y hora desde el móvil. El centro gestiona la agenda desde un panel privado.</p>
-                <p class="project-type">Sistema de reservas</p>
-              </div>
-            </article>
-          </div>
+            </div>
+            <div class="project-body">
+              <span class="tag-demo">Ejemplo</span>
+              <h3>Centro de estética</h3>
+              <p>Reservas online desde el móvil.</p>
+            </div>
+          </article>
 
-          <div class="col-md-6 col-lg-4">
-            <article class="project">
-              <div class="project-shot project-shot--shop" aria-hidden="true">
+          <article class="project">
+            <div class="project-shot project-shot--c" aria-hidden="true">
+              <div class="mock">
                 <div class="mock-bar"><i></i><i></i><i></i></div>
                 <div class="mock-body">
                   <div class="mock-line w-40 strong"></div>
                   <div class="mock-products"><span></span><span></span><span></span><span></span></div>
                 </div>
               </div>
-              <div class="project-body">
-                <span class="tag-demo">Ejemplo</span>
-                <h3 class="project-title">Tienda online de productos locales</h3>
-                <p>Catálogo, carrito y pago seguro para vender productos de proximidad, con control de stock y pedidos.</p>
-                <p class="project-type">Ecommerce</p>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <div class="project-next">
-          <p class="mb-0">¿Quieres que tu proyecto sea uno de los primeros en aparecer aquí?</p>
-          <a class="btn btn-primary" href="#contacto">Hablemos de tu proyecto</a>
+            </div>
+            <div class="project-body">
+              <span class="tag-demo">Ejemplo</span>
+              <h3>Productos locales</h3>
+              <p>Tienda online con pago seguro.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -296,19 +232,14 @@
       <div class="container">
         <div class="row gy-5">
           <div class="col-lg-5">
-            <h2 id="contacto-title" class="section-title">Cuéntanos qué necesitas</h2>
-            <p class="section-lead">Rellena el formulario y te responderemos personalmente con los siguientes pasos. Pedir presupuesto no te compromete a nada.</p>
+            <h2 id="contacto-title" class="section-title">Cuéntanos tu proyecto</h2>
+            <p class="section-lead">Te respondemos personalmente. Sin compromiso.</p>
 
-            <!-- Los datos se rellenan desde src/js/site.config.js. Si un dato está vacío, no se muestra. -->
-            <ul class="contact-list" data-contact-details>
-              <li>
-                <span class="contact-label">Zona</span>
-                <span>Osona, Cataluña. También trabajamos en remoto.</span>
-              </li>
-            </ul>
+            <!-- Se rellena desde src/js/site.config.js -->
+            <div class="contact-quick" data-contact-details></div>
           </div>
 
-          <div class="col-lg-6 offset-lg-1">
+          <div class="col-lg-7 col-xl-6 offset-xl-1">
             <form class="contact-form needs-validation" data-contact-form novalidate>
               <div class="row g-3">
                 <div class="col-sm-6">
@@ -323,7 +254,7 @@
                 <div class="col-sm-6">
                   <label for="f-email" class="form-label">Correo electrónico</label>
                   <input id="f-email" name="email" type="email" class="form-control" autocomplete="email" required>
-                  <div class="invalid-feedback">Escribe un correo válido, por ejemplo nombre@empresa.com.</div>
+                  <div class="invalid-feedback">Escribe un correo válido.</div>
                 </div>
                 <div class="col-sm-6">
                   <label for="f-telefono" class="form-label">Teléfono <span class="optional">(opcional)</span></label>
@@ -341,12 +272,12 @@
                     <option value="mantenimiento">Hosting y mantenimiento</option>
                     <option value="otro">Otro / todavía no lo sé</option>
                   </select>
-                  <div class="invalid-feedback">Elige el tipo de servicio que te interesa.</div>
+                  <div class="invalid-feedback">Elige un tipo de servicio.</div>
                 </div>
                 <div class="col-12">
                   <label for="f-mensaje" class="form-label">Mensaje</label>
-                  <textarea id="f-mensaje" name="mensaje" class="form-control" rows="5" minlength="10" required
-                            placeholder="Cuéntanos tu idea, qué tienes ahora y qué te gustaría conseguir."></textarea>
+                  <textarea id="f-mensaje" name="mensaje" class="form-control" rows="4" minlength="10" required
+                            placeholder="¿Qué te gustaría conseguir?"></textarea>
                   <div class="invalid-feedback">Cuéntanos un poco más (mínimo 10 caracteres).</div>
                 </div>
 
@@ -359,7 +290,7 @@
                 <div class="col-12">
                   <div class="form-check">
                     <input id="f-privacidad" name="privacidad" class="form-check-input" type="checkbox" required>
-                    <label for="f-privacidad" class="form-check-label">He leído y acepto la <a href="/privacidad.html">política de privacidad</a>.</label>
+                    <label for="f-privacidad" class="form-check-label">Acepto la <a href="/privacidad.html">política de privacidad</a>.</label>
                     <div class="invalid-feedback">Necesitamos tu consentimiento para responderte.</div>
                   </div>
                 </div>
